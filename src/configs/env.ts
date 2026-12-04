@@ -7,5 +7,8 @@ export const env = cleanEnv(process.env, {
 
   //DATABASE
   MONGO_URI: str(),
-  DB_NAME: str()
+  DB_NAME: str(),
+
+  DB_DIRECTORY: str(),
+  DB_FILENAME: str()
 });

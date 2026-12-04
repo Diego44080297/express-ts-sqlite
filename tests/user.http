@@ -1,0 +1,26 @@
+### ESPOINTS Tets
+### BASE URL
+@urlBase = http://localhost:3000
+
+### GET all user /api/user
+GET {{urlBase}}/api/user
+Accept: application/json
+
+### POST register user /api/user/register
+POST {{urlBase}}/api/user/register
+Content-Type: application/json
+
+{
+  "fullname" : "Test 1",
+  "email" : "example@example.com",
+  "password" : "1234"
+}
+
+### POST login user /api/user/login
+POST {{urlBase}}/api/user/login
+Content-Type: application/json
+
+{
+  "email" : "example@example.com",
+  "password" : "1234"
+}

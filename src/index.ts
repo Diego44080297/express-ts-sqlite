@@ -1,11 +1,12 @@
 import express, {json, Request, Response, NextFunction} from 'express';
 import morgan from 'morgan';
-import { env } from './config/env.js';
-import { connectedDatabase } from './config/database.js';
+import { env } from './configs/env.js';
+import { connectedDatabase } from './configs/database.js';
+import { userRoutes } from './routes/userRoutes.js';
 
 async function init(){
   try{
-    await connectedDatabase();
+    connectedDatabase();
 
     //INIT EXPRESS CONFIG
     const app = express();
@@ -14,9 +15,8 @@ async function init(){
     app.use(morgan('dev'));
 
     //ENDPOINTS
-    app.get('/api', (req: Request, res: Response) => {
-      res.json({ message: 'Hello Express!' });
-    });
+    app.use('/api/user', userRoutes);
+    //app.use('/api/product,');
 
     //ROUTER ERROR
     app.use((req: Request, res: Response) => {
@@ -35,7 +35,7 @@ async function init(){
     });
   }
   catch(error){
-    console.error('Error conectando a MongoDB: ', error);
+    console.error('Error al establecer conexiones DB: ', error);
     process.exit(1);
   }
 }
