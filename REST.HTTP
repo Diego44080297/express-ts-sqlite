@@ -1,0 +1,7 @@
+### ESPOINTS Tets
+### BASE URL
+@urlBase = http://localhost:3000
+
+### GET /api TEST: Hello Express!
+GET {{urlBase}}/api
+Accept: application/json
