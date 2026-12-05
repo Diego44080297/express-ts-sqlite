@@ -1,5 +1,5 @@
 {
-  "name": "express-ts-mongodb",
+  "name": "express-ts-sqlite",
   "version": "1.0.0",
   "private": true,
   "type": "module",

@@ -5,11 +5,7 @@ import { registerUserHandler } from './registerUserHandler.js';
 
 export function registerUserController(req:Request, res:Response, next:NextFunction){
   try { 
-    const command:RegisterUserCommand = req.body ?? {};
-
-    if(!command.fullname || !command.email || !command.password)
-      return res.status(400).json({ message: 'Data esperada incompleta' });
-
+    const command:RegisterUserCommand = req.body;
     const result = registerUserHandler.execute(command);
 
     return result 

@@ -1,4 +1,4 @@
-# Express Typescript MongoDB Atlas 
+# Express Typescript SQLite
 
 Minimal Node.js + Typescript + Express project template for building REST APIs.
 

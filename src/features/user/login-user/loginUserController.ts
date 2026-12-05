@@ -5,11 +5,7 @@ import { GlobalExceptionsError } from "../../../exceptions/GlobalExceptionsError
 
 export function loginUserController(req:Request, res:Response, next:NextFunction){
   try {
-    const command:LoginUserCommand = req.body ?? {};
-    
-    if(!command.email || !command.password)
-      return res.status(400).json({ message: 'Data esperada incompleta' });
-
+    const command:LoginUserCommand = req.body;
     const result = loginUserHandler.execute(command);
 
     return res.json({

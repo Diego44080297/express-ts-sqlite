@@ -11,9 +11,9 @@ POST {{urlBase}}/api/user/register
 Content-Type: application/json
 
 {
-  "fullname" : "Test 1",
-  "email" : "example@example.com",
-  "password" : "1234"
+  "fullname" : "Diego Sanchez",
+  "email" : "diego1075@hotmail.com",
+  "password" : "1234cinco"
 }
 
 ### POST login user /api/user/login
@@ -21,6 +21,6 @@ POST {{urlBase}}/api/user/login
 Content-Type: application/json
 
 {
-  "email" : "example@example.com",
-  "password" : "1234"
+  "email" : "diego1075@hotmail.com",
+  "password" : "1234cinco"
 }
